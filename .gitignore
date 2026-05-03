@@ -1,0 +1,40 @@
+# Build directories (ROS2/colcon)
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+
+# VSCode IntelliSense databases (very large)
+.vscode/
+*.vc.db
+*.vc.db-shm
+*.vc.db-wal
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large external repos (can be cloned separately - see README)
+zonouz_all/llc/PX4-Autopilot/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
+.venv/
+venv/

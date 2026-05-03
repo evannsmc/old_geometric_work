@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>geom_ctrl_cpp</name>
+  <version>0.0.0</version>
+  <description>Example package with modular libraries</description>
+  <maintainer email="you@example.com">Your Name</maintainer>
+  <license>Apache License 2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>rclcpp</depend>
+
+</package>
